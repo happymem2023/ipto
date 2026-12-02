@@ -1,5 +1,5 @@
 {
-  "cookies": "Y19wcm92aW5jZT0wODY7IGNfdF9pZD1mZjI2NmE1YWQ2OGIzMzc3Y2M0OWI2NzBkMWFjYjg3OA==",
-  "expires": 1796236217,
-  "update_day": "2026-11-19"
+  "cookies": "Y19wcm92aW5jZT0wODY7IGNfdF9pZD1kNWJiNzQ1NmNjMjgxMGZkOWRhY2JmZGUxM2FmZWMzYw==",
+  "expires": 1797445818,
+  "update_day": "2026-12-03"
 }
